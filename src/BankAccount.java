@@ -4,12 +4,10 @@ public class BankAccount {
     private String accountType;
     private double balance;
 
-    // Default constructor: starts with safe placeholder details.
     public BankAccount() {
         this("TEMP-000", "New Account", "Savings", 0.0);
     }
 
-    // Parameterised constructor
     public BankAccount(String accountNumber, String accountHolder,
                        String accountType, double initialBalance) {
         setAccountNumber(accountNumber);
